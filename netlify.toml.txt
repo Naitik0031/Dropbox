@@ -1,0 +1,8 @@
+[build]
+  functions = "functions"   # Folder where Netlify Functions are stored
+  publish = "public"        # Folder where your frontend files (HTML, CSS, JS) live
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
